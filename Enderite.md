@@ -1,0 +1,1 @@
+Enderite Crafting Guide: https://www.youtube.com/watch?v=33YthcNW3qU
