@@ -1,4 +1,5 @@
 To-do list:
-- [ ] Finish wiki page
+- [x] Create CurseForge page
+- [x] Create Modrinth page
 - [ ] Add reinforced shields
-- [ ] Port to java 8
+- [ ] Finish wiki page
